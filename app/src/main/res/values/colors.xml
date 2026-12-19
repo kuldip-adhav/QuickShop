@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Minimal Light Theme -->
+    <color name="toolbar_background_teal">#79CDD2</color>
+    <color name="total_price_background_teal">#8ED6D9</color>
+    <color name="buy_now_button_teal">#1CC7CC</color>
+    <color name="delete_icon_red">#E53935</color>
+    <color name="text_dark_gray">#333333</color>
+    <color name="text_light_gray">#888888</color>
+
+    <!-- Royal Luxury Palette -->
+    <color name="royal_navy_start">#0F2027</color>
+    <color name="royal_navy_mid">#203A43</color>
+    <color name="royal_navy_end">#2C5364</color>
+    <color name="luxury_gold">#D4AF37</color>
+    <color name="luxury_gold_dark">#C9A227</color>
+    <color name="card_background_dark">#1E1E1E</color>
+    <color name="total_price_card_background">#111111</color>
+    <color name="soft_red_delete">#FF4C4C</color>
+
+    <!-- Existing Palette -->
+    <color name="colorPrimary">#6A1B9A</color>
+    <color name="colorPrimaryDark">#4A148C</color>
+    <color name="colorAccent">#9C27B0</color>
+    <color name="luxury_gradient_start">#FDFBFF</color>
+    <color name="luxury_gradient_end">#F3E5F5</color>
+    <color name="button_gradient_start">#9C27B0</color>
+    <color name="button_gradient_end">#6A1B9A</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="status_placed">#9C27B0</color>
+    <color name="status_shipped">#1976D2</color>
+    <color name="status_delivered">#388E3C</color>
+    <color name="status_cancelled">#D32F2F</color>
+    <color name="glass_white">#E6FFFFFF</color>
+    <color name="blue">#2196F3</color>
+    <color name="pink">#E91E63</color>
+    <color name="teal_200">#80CBC4</color>
+    <color name="teal_700">#00796B</color>
+    <color name="purple_500">@color/colorPrimary</color>
+    <color name="purple_700">@color/colorPrimaryDark</color>
+    <color name="textHeading">@color/text_primary</color>
+</resources>
